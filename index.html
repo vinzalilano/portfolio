@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vinz Alilano — AI & Full-Stack Software Engineer</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Portfolio of Vinz Alilano, a professional full-stack software engineer specializing in JavaScript, Python, PHP, and AI integration. Re-designed from bryllim.com.">
+  <meta name="keywords" content="Software Engineer, Portfolio, Full-Stack Developer, AI Engineer, JavaScript, Python, PHP, Web Development">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Vinz Alilano — AI & Software Engineer">
+  <meta property="og:description" content="Portfolio of Vinz Alilano, full-stack software engineer specializing in JavaScript, Python, and PHP.">
+  <meta property="og:type" content="website">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- CSS Styling -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Ambient Glowing Background Orbs (Dark Mode Only) -->
+  <div class="ambient-glow bg-glow-1"></div>
+  <div class="ambient-glow bg-glow-2"></div>
+
+  <!-- Main Scroll Container -->
+  <div class="portfolio-container">
+    
+    <!-- Outer Card Wrapper -->
+    <main class="portfolio-card">
+      
+      <!-- Top Action Bar (Theme Selector) -->
+      <div class="action-bar">
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark/light theme">
+          <!-- Light Mode Icon (Sun) -->
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M4.93 4.93l1.41 1.41"/><path d="M17.66 17.66l1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="M6.34 17.66l-1.41 1.41"/><path d="M19.07 4.93l-1.41 1.41"/></svg>
+          <!-- Dark Mode Icon (Moon) -->
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </div>
+
+      <!-- Section: Profile Header -->
+      <header class="profile-header">
+        
+        <div class="profile-info-block">
+          <!-- Location Badge -->
+          <div class="location-badge">
+            <span class="pulse-dot"></span>
+            <span class="location-text">Panabo City, Philippines</span>
+          </div>
+
+          <!-- Developer Name -->
+          <h1 class="dev-name">
+            Vinz Alilano
+          </h1>
+
+          <!-- Role Titles -->
+          <p class="dev-role">AI \ Software Engineer \ Tech Specialist</p>
+
+
+
+          <!-- Profile Actions (CTAs) -->
+          <div class="profile-actions">
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vinzalilano22@gmail.com&su=Schedule%20a%20Call&body=Hi%20Vinz%2C%0A%0AI%20would%20like%20to%20schedule%20a%20call%20with%20you.%0A%0ABest%20regards%2C" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Schedule a Call
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="mailto:vinzalilano22@gmail.com" class="btn btn-secondary">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              Send Email
+            </a>
+            <a href="assets/DNSC Alilano, Vinz. Skills Inventory.pdf" download="DNSC Alilano, Vinz. Skills Inventory.pdf" class="btn btn-secondary">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+              Download CV
+            </a>
+          </div>
+        </div>
+
+        <!-- Profile Avatar Picture -->
+        <div class="profile-avatar-container">
+          <div class="avatar-glow"></div>
+          <img src="assets/profile.jpg" alt="Vinz Alilano" class="profile-avatar-img">
+        </div>
+
+      </header>
+
+      <!-- Section: Split Body Layout (About & Tech Stack | Access Card & Experience Timeline) -->
+      <div class="split-layout">
+        
+        <!-- Left Side: About & Tech Stack -->
+        <div class="split-left">
+          
+          <!-- About Block -->
+          <section class="section-block" id="about">
+            <h2 class="section-heading">About</h2>
+            <div class="about-text">
+              <p>I am an IT student and aspiring front-end developer pursuing a <strong>Bachelor of Science in Information Technology</strong> at Davao Del Norte State College (2022 - Present). I specialize in designing and building responsive, user-friendly web interfaces using <strong>HTML, CSS, JavaScript, and Bootstrap</strong>.</p>
+              <p>I have hands-on experience developing front-end dashboards and layouts for impactful projects, including <strong>PoultryMate</strong> (an IoT-based poultry monitoring system) and <strong>MedLink</strong> (a medical web application). Through these experiences, I have refined my skills in turning wireframes and Figma designs into interactive, clean web applications.</p>
+              <p>Beyond web development, I have a strong foundation in <strong>IT Desktop Support</strong> and hardware maintenance, gained through my role at the Panabo City Engineering Office and SPES programs. I enjoy troubleshooting systems, managing hardware optimization, and creating digital solutions that bridge the gap between technology and everyday needs.</p>
+            </div>
+          </section>
+
+          <!-- Tech Stack Block -->
+          <section class="section-block" id="tech-stack">
+            <div class="section-header-row">
+              <h2 class="section-heading">Tech Stack</h2>
+              <a href="#" class="view-all-link">View All</a>
+            </div>
+
+            <div class="tech-groups-container">
+              <!-- Frontend Group -->
+              <div class="tech-group">
+                <h3 class="tech-group-title">Frontend</h3>
+                <div class="tech-tags">
+                  <span class="tag tag-js">JavaScript</span>
+                  <span class="tag tag-ts">TypeScript</span>
+                  <span class="tag tag-react">React</span>
+                  <span class="tag tag-next">Next.js</span>
+                  <span class="tag tag-tailwind">TailwindCSS</span>
+                  <span class="tag tag-vue">Vue.js</span>
+                </div>
+              </div>
+
+              <!-- Backend Group -->
+              <div class="tech-group">
+                <h3 class="tech-group-title">Backend</h3>
+                <div class="tech-tags">
+                  <span class="tag tag-node">Node.js</span>
+                  <span class="tag tag-python">Python</span>
+                  <span class="tag tag-fastapi">FastAPI</span>
+                  <span class="tag tag-php">PHP</span>
+                  <span class="tag tag-laravel">Laravel</span>
+                  <span class="tag tag-postgres">PostgreSQL</span>
+                </div>
+              </div>
+
+              <!-- AI & Infrastructure -->
+              <div class="tech-group">
+                <h3 class="tech-group-title">AI & DevOps</h3>
+                <div class="tech-tags">
+                  <span class="tag tag-openai">OpenAI API</span>
+                  <span class="tag tag-langchain">LangChain</span>
+                  <span class="tag tag-pytorch">PyTorch</span>
+                  <span class="tag tag-docker">Docker</span>
+                  <span class="tag tag-aws">AWS</span>
+                  <span class="tag tag-supabase">Supabase</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+        </div>
+
+        <!-- Right Side: Membership Hologram Card & Timeline -->
+        <div class="split-right">
+          
+          <!-- Access Card Hologram Widget -->
+          <div class="access-card-container">
+            <div class="access-card" id="devs-access-card">
+              <!-- Card Glare Reflection Element -->
+              <div class="card-glare" id="card-glare"></div>
+              
+              <!-- Card Details -->
+              <div class="card-top">
+                <div class="card-logo-area">
+                  <span class="card-title-main">DNSC</span>
+                  <span class="card-subtitle-sub">Institute of Computing</span>
+                </div>
+                <div class="card-chip">
+                  <!-- Holographic gold smart chip SVG -->
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 80" fill="none" class="chip-svg">
+                    <rect width="100" height="80" rx="12" fill="url(#chip-grad)" />
+                    <rect x="10" y="10" width="80" height="60" rx="8" stroke="#111" stroke-width="2" opacity="0.3"/>
+                    <path d="M30 10v60M70 10v60M10 40h80M30 25h40M30 55h40" stroke="#111" stroke-width="2" opacity="0.3"/>
+                    <defs>
+                      <linearGradient id="chip-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#ffe259" />
+                        <stop offset="100%" stop-color="#ffa751" />
+                      </linearGradient>
+                    </defs>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="card-middle">
+                <span class="card-badge">BSIT Student</span>
+                <span class="card-member-id">ID: 2022-099261</span>
+              </div>
+
+              <div class="card-bottom">
+                <div class="card-holder-info">
+                  <div class="card-holder-name">VINZ B. ALILANO</div>
+                  <div class="card-holder-role">Front-End Developer</div>
+                </div>
+                <!-- Mini futuristic QR details -->
+                <div class="card-qr">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" class="qr-svg">
+                    <!-- Standard clean QR pattern -->
+                    <rect width="100" height="100" fill="none"/>
+                    <!-- Finder Patterns -->
+                    <rect x="5" y="5" width="30" height="30" stroke="currentColor" stroke-width="6"/>
+                    <rect x="14" y="14" width="12" height="12" fill="currentColor"/>
+                    
+                    <rect x="65" y="5" width="30" height="30" stroke="currentColor" stroke-width="6"/>
+                    <rect x="74" y="14" width="12" height="12" fill="currentColor"/>
+                    
+                    <rect x="5" y="65" width="30" height="30" stroke="currentColor" stroke-width="6"/>
+                    <rect x="14" y="74" width="12" height="12" fill="currentColor"/>
+                    
+                    <!-- Dummy pixels -->
+                    <rect x="45" y="15" width="10" height="10" fill="currentColor"/>
+                    <rect x="55" y="25" width="10" height="10" fill="currentColor"/>
+                    <rect x="40" y="45" width="15" height="15" fill="currentColor"/>
+                    <rect x="65" y="50" width="10" height="25" fill="currentColor"/>
+                    <rect x="80" y="65" width="15" height="10" fill="currentColor"/>
+                    <rect x="50" y="80" width="20" height="15" fill="currentColor"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <p class="access-card-caption">✨ Hover over card to interact in 3D</p>
+          </div>
+
+          <!-- Timeline Section -->
+          <section class="section-block timeline-section" id="experience">
+            <h2 class="section-heading">Experience</h2>
+            <div class="timeline-container">
+              
+              <!-- Timeline Item 1 -->
+              <div class="timeline-item">
+                <div class="timeline-marker is-active">
+                  <span class="timeline-marker-dot"></span>
+                </div>
+                <div class="timeline-content-box">
+                  <span class="timeline-date">2024 — Present</span>
+                  <h3 class="timeline-role">Freelance Web Developer</h3>
+                  <h4 class="timeline-company">Upwork</h4>
+                  <p class="timeline-desc">Developing custom web applications, API integrations, and full-stack solutions for global clients. Focused on clean architecture, performance optimization, and responsive design.</p>
+                </div>
+              </div>
+
+              <!-- Timeline Item 2 -->
+              <div class="timeline-item">
+                <div class="timeline-marker">
+                  <span class="timeline-marker-dot"></span>
+                </div>
+                <div class="timeline-content-box">
+                  <span class="timeline-date">2024 — 2025</span>
+                  <h3 class="timeline-role">Tech Support Specialist</h3>
+                  <h4 class="timeline-company">Panabo Engineering's Office</h4>
+                  <p class="timeline-desc">Provided technical assistance, system troubleshooting, network configuration, and hardware maintenance to ensure smooth IT and software operations in the engineering department.</p>
+                </div>
+              </div>
+
+              <!-- Timeline Item 3 -->
+              <div class="timeline-item">
+                <div class="timeline-marker">
+                  <span class="timeline-marker-dot"></span>
+                </div>
+                <div class="timeline-content-box">
+                  <span class="timeline-date">2025 — Present</span>
+                  <h3 class="timeline-role">Full Stack Dev (OJT Intern)</h3>
+                  <h4 class="timeline-company">Nehemiah Solutions Corporation</h4>
+                  <p class="timeline-desc">Contributing as a Full Stack Developer Intern on web platforms (including Pickle Pro World). Collaborating on full-stack features, layout responsive design, and database configuration. Located at Door 7 Green House, Hitachi Drive, Juan Luna St., Davao City.</p>
+                </div>
+              </div>
+
+            </div>
+          </section>
+
+        </div>
+
+      </div>
+
+      <!-- Section: Recent Projects -->
+      <section class="section-block full-width-section" id="projects">
+        <div class="section-header-row">
+          <h2 class="section-heading">Recent Projects</h2>
+          <a href="#" class="view-all-link">View All</a>
+        </div>
+
+        <div class="projects-grid">
+          
+          <!-- Project 1 -->
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <div class="project-bg-art art-poultrymate">
+                <span class="art-logo-text">PoultryMate</span>
+                <span class="art-floating-code">Capstone Project</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">PoultryMate</h3>
+                <a href="https://cap-stone-8824a.web.app/index.html" target="_blank" rel="noopener noreferrer" class="project-link-arrow">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                </a>
+              </div>
+              <p class="project-subtitle">A smart, IoT-enabled poultry farm monitoring and management system designed to track environmental metrics and optimize farm production.</p>
+              <div class="project-tech-row">
+                <span class="proj-badge">HTML5</span>
+                <span class="proj-badge">CSS3</span>
+                <span class="proj-badge">JavaScript</span>
+                <span class="proj-badge">Firebase</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <div class="project-bg-art art-picklepro">
+                <span class="art-logo-text">Pickle Pro World</span>
+                <span class="art-floating-code">Booking Platform</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">Pickle Pro World</h3>
+                <a href="https://pickleproworld.com/" target="_blank" rel="noopener noreferrer" class="project-link-arrow">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                </a>
+              </div>
+              <p class="project-subtitle">Leading platform for pickleball court management, booking, and community in the Philippines.</p>
+              <div class="project-tech-row">
+                <span class="proj-badge">PHP</span>
+                <span class="proj-badge">Laravel</span>
+                <span class="proj-badge">Bootstrap</span>
+                <span class="proj-badge">MySQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <!-- Project 3 -->
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <div class="project-bg-art art-fundwise">
+                <span class="art-logo-text">FundWise</span>
+                <span class="art-floating-code">Finance Tracker</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">FundWise</h3>
+                <a href="https://github.com/vinzalilano" target="_blank" rel="noopener noreferrer" class="project-link-arrow">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                </a>
+              </div>
+              <p class="project-subtitle">Financial management app with real-time expense tracking, budget management, and AI-powered insights. Features intelligent analytics for holistic personal wellness and savings goals.</p>
+              <div class="project-tech-row">
+                <span class="proj-badge">React</span>
+                <span class="proj-badge">TailwindCSS</span>
+                <span class="proj-badge">Node.js</span>
+                <span class="proj-badge">MongoDB</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <div class="project-bg-art art-omssystem">
+                <span class="art-logo-text">OMS System</span>
+                <span class="art-floating-code">Office Management</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">OMS System</h3>
+                <a href="https://github.com/vinzalilano" target="_blank" rel="noopener noreferrer" class="project-link-arrow">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                </a>
+              </div>
+              <p class="project-subtitle">B2B SaaS platform with Multi-tenant Architecture ensuring strict data isolation while serving diverse industries through a unified codebase. Built to handle complex business operations beyond simple CRUD.</p>
+              <div class="project-tech-row">
+                <span class="proj-badge">Laravel</span>
+                <span class="proj-badge">Livewire</span>
+                <span class="proj-badge">TailwindCSS</span>
+                <span class="proj-badge">MySQL</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Section: Certifications -->
+      <section class="section-block full-width-section" id="certifications">
+        <div class="section-header-row">
+          <h2 class="section-heading">Certifications</h2>
+          <a href="#" class="view-all-link">View All</a>
+        </div>
+
+        <div class="certifications-grid">
+          
+          <!-- Cert 1: Cisco Ethical Hacker -->
+          <a href="assets/cisco_ethical_hacker.jpg" target="_blank" class="cert-card-link">
+            <div class="cert-card">
+              <div class="cert-icon cisco-cert">
+                <span style="font-size:0.65rem;font-weight:800;letter-spacing:-0.03em;">CISCO</span>
+              </div>
+              <div class="cert-body">
+                <h3 class="cert-title">Ethical Hacker</h3>
+                <p class="cert-issuer">Cisco Networking Academy · Dec 2025</p>
+                <p class="cert-desc">Penetration testing, vulnerability scanning, wireless exploitation, and post-exploitation reporting.</p>
+              </div>
+            </div>
+          </a>
+
+          <!-- Cert 2: Cisco Cybersecurity Essentials -->
+          <a href="assets/cisco_cybersecurity_essentials.jpg" target="_blank" class="cert-card-link">
+            <div class="cert-card">
+              <div class="cert-icon cisco-cert">
+                <span style="font-size:0.65rem;font-weight:800;letter-spacing:-0.03em;">CISCO</span>
+              </div>
+              <div class="cert-body">
+                <h3 class="cert-title">Cybersecurity Essentials</h3>
+                <p class="cert-issuer">Cisco Networking Academy · May 2025</p>
+                <p class="cert-desc">Fundamentals of data integrity, confidentiality, threat defense architectures, and system hardening.</p>
+              </div>
+            </div>
+          </a>
+
+          <!-- Cert 3: Level App 2.0 Participation -->
+          <a href="assets/levelapp_realitech.jpg" target="_blank" class="cert-card-link">
+            <div class="cert-card">
+              <div class="cert-icon levelapp-cert">🚀</div>
+              <div class="cert-body">
+                <h3 class="cert-title">Level App 2.0 Participant</h3>
+                <p class="cert-issuer">RealiTech · DNSC, May 2025</p>
+                <p class="cert-desc">Presented the RealiTech startup platform during the 3rd-year BSIT pitching competition and booth exhibit.</p>
+              </div>
+            </div>
+          </a>
+
+        </div>
+      </section>
+
+
+      <!-- Section: Open for Work -->
+      <section class="section-block full-width-section speaking-banner">
+        <div class="speaking-content">
+          <h2 class="speaking-title">Ready for Opportunities & Collaboration</h2>
+          <p class="speaking-description">I am currently open to full-time roles, contract developer opportunities, and collaborative full-stack projects. Ready to contribute technical expertise in modern web frameworks, database administration, and software design.</p>
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vinzalilano22@gmail.com&su=Hiring%20Inquiry%20-%20Vinz%20Alilano&body=Hi%20Vinz%2C%0A%0AI%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20work%2Fcollaboration%20opportunity%20with%20you.%0A%0ABest%20regards%2C" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-speak">
+            Hire Me / Let's Talk
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- Section: Footer Socials -->
+      <footer class="portfolio-footer">
+        
+        <div class="footer-left">
+          <p class="copyright">© 2026 Vinz Alilano. All rights reserved.</p>
+        </div>
+
+        <div class="footer-right">
+          <div class="footer-links">
+            <a href="mailto:vinzalilano22@gmail.com" class="footer-link">vinzalilano22@gmail.com</a>
+            <span class="footer-separator">•</span>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vinzalilano22@gmail.com&su=Schedule%20a%20Call&body=Hi%20Vinz%2C%0A%0AI%20would%20like%20to%20schedule%20a%20call%20with%20you.%0A%0ABest%20regards%2C" target="_blank" rel="noopener noreferrer" class="footer-link">Schedule Call</a>
+          </div>
+          
+          <div class="social-links">
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/Vinzalilano2212" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <!-- GitHub -->
+            <a href="https://github.com/vinzalilano" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+            </a>
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/v1nzdotes/" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </footer>
+
+    </main>
+
+  </div>
+
+  <!-- FLOATING INTERACTIVE AI CHATBOT -->
+  <div class="chatbot-widget">
+    <!-- Chat Trigger Bubble Button -->
+    <button id="chatbot-trigger" class="chatbot-trigger-btn" aria-label="Chat with Vinz's AI Twin">
+      <span class="trigger-notification"></span>
+      <span class="trigger-avatar-wrapper">
+        <img src="assets/profile.jpg" alt="Vinz AI Avatar" class="trigger-avatar">
+      </span>
+      <span class="trigger-label">Chat with Vinz</span>
+      <svg class="trigger-chat-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+    </button>
+
+    <!-- Chat Drawer Panel -->
+    <div id="chatbot-drawer" class="chatbot-drawer-container">
+      
+      <!-- Drawer Header -->
+      <div class="chat-header">
+        <div class="chat-header-profile">
+          <div class="chat-header-avatar-box">
+            <img src="assets/profile.jpg" alt="Vinz Alilano" class="chat-header-avatar">
+            <span class="online-indicator"></span>
+          </div>
+          <div class="chat-header-info">
+            <span class="chat-header-name">Vinz's AI Twin</span>
+            <span class="chat-header-status">Online • AI Assistant</span>
+          </div>
+        </div>
+        <button id="chatbot-close" class="chat-close-btn" aria-label="Close Chat">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="6" y1="6" y2="18"/><line x1="6" x2="18" y1="6" y2="18"/></svg>
+        </button>
+      </div>
+
+      <!-- Drawer Body / Message Logs -->
+      <div id="chat-messages" class="chat-messages-body">
+        
+        <!-- Welcome Message -->
+        <div class="msg-row msg-incoming">
+          <div class="msg-avatar-icon">🤖</div>
+          <div class="msg-bubble">
+            <p>Hey there! 👋 I am Vinz's AI replica. Feel free to ask me anything about his work, background, tech stack, or availability!</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Quick Option Action Chips -->
+      <div class="chat-chips-area">
+        <button class="chat-chip" data-question="What is your current tech stack?">💻 Tech Stack</button>
+        <button class="chat-chip" data-question="Tell me about your recent projects.">📂 Recent Projects</button>
+        <button class="chat-chip" data-question="Are you available for freelance work?">💼 Availability</button>
+        <button class="chat-chip" data-question="How can I contact you?">📞 Contact Info</button>
+      </div>
+
+      <!-- Drawer Footer / Input area -->
+      <form id="chat-input-form" class="chat-input-form">
+        <div class="chat-input-wrapper">
+          <textarea id="chat-textarea" placeholder="Type a message..." maxlength="1000" rows="1" required></textarea>
+          <span id="chat-char-counter" class="chat-counter">0/1000</span>
+        </div>
+        <button type="submit" id="chat-send-btn" class="chat-send-btn" aria-label="Send Message">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+        </button>
+      </form>
+
+    </div>
+  </div>
+
+  <!-- JavaScript Modules -->
+  <script src="js/theme.js" defer></script>
+  <script src="js/card-tilt.js" defer></script>
+  <script src="js/chatbot.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

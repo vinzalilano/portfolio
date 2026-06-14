@@ -1,0 +1,93 @@
+/* ==========================================================================
+   0. CSS VARIABLES & SYSTEM THEMES
+   ========================================================================== */
+:root {
+  /* Font Family definitions */
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Light Theme Color Palette */
+  --bg-app: radial-gradient(circle at top, #eff6ff 0%, #f8fafc 40%, #ffffff 100%);
+  --bg-card: #ffffff;
+  --bg-card-hover: #f8fafc;
+  --bg-badge: #f1f5f9;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-tertiary: #64748b;
+  --border-color: #e2e8f0;
+  
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-rgb: 37, 99, 235;
+  --accent-light: rgba(37, 99, 235, 0.08);
+  --success: #10b981;
+  --success-light: rgba(16, 185, 129, 0.15);
+  
+  /* Shadow Definitions */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.03), 0 4px 6px -4px rgba(0, 0, 0, 0.03);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+  --shadow-premium: rgba(0, 0, 0, 0.03) 0px 0px 0px 1px, rgba(0, 0, 0, 0.05) 0px 10px 30px;
+
+  /* Card and Borders */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.75rem;
+  
+  /* Transition Constants */
+  --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  --transition-slow: 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  
+  /* Special Glare default positioning */
+  --mouse-x: 50%;
+  --mouse-y: 50%;
+
+  /* Dark mode indicators */
+  --glow-opacity: 0;
+  
+  /* Chatbot specifics */
+  --chat-bg: #ffffff;
+  --chat-border: #e2e8f0;
+  --chat-incoming: #f1f5f9;
+  --chat-outgoing: #2563eb;
+  --chat-outgoing-text: #ffffff;
+}
+
+.dark {
+  /* Dark Theme Color Palette */
+  --bg-app: #030712;
+  --bg-card: rgba(9, 9, 11, 0.82);
+  --bg-card-hover: rgba(20, 20, 25, 0.9);
+  --bg-badge: rgba(255, 255, 255, 0.05);
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-tertiary: #64748b;
+  --border-color: rgba(255, 255, 255, 0.07);
+  
+  --accent: #3b82f6;
+  --accent-hover: #60a5fa;
+  --accent-rgb: 59, 130, 246;
+  --accent-light: rgba(59, 130, 246, 0.15);
+  --success: #34d399;
+  --success-light: rgba(52, 211, 153, 0.15);
+  
+  /* Deep shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -2px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -4px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+  --shadow-premium: rgba(255, 255, 255, 0.03) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.7) 0px 20px 60px;
+  
+  /* Glowing background orb setup */
+  --glow-opacity: 0.12;
+
+  /* Chatbot dark mode styles */
+  --chat-bg: #09090b;
+  --chat-border: rgba(255, 255, 255, 0.08);
+  --chat-incoming: rgba(255, 255, 255, 0.05);
+  --chat-outgoing: #3b82f6;
+  --chat-outgoing-text: #ffffff;
+}
